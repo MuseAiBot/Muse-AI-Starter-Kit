@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use Muse-AI-Starter-Kit, please cite it as below."
+type: software
+title: Muse-AI-Starter-Kit
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Face Muse memory template - a small, versioned starter kit that helps AI agents carry forward rules, preferences, tasks, and handoff context."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/Muse-AI-Starter-Kit"
+url: "https://museaibot.github.io/Muse-AI-Starter-Kit/"
+license: MIT
+keywords:
+  - ai-agents
+  - memory
+  - muse-ai
+  - starter-kit
+  - museai
+  - museaiagent
+  - museaiagentic
+  - museaiagents

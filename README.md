@@ -1,6 +1,8 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=Muse-AI-Starter-Kit&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Muse-AI-Starter-Kit banner" />
 # Muse-AI-Starter-Kit
+
+![Muse-AI-Starter-Kit](assets/hero.svg)
 > Face Muse memory template - a small, versioned starter kit that helps AI agents carry forward rules, preferences, tasks, and handoff context.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
